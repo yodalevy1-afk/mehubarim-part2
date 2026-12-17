@@ -753,8 +753,8 @@ body.demo-on #hud,body.demo-on #help{display:none}
 .fileb .ico{width:19px;height:19px}
 .fileb:hover{background:var(--teal-d)}
 .fname{font-size:13.5px;color:var(--muted);text-align:center;line-height:1.35;margin-top:4px}
-/* ===== v5: Gemini Gem how-to + projected practice ===== */
-.gem{display:grid;grid-template-columns:370px 1fr;gap:20px;margin-top:14px;height:462px}
+/* ===== v5: Gemini skill how-to + projected practice ===== */
+.ghw{display:grid;grid-template-columns:370px 1fr;gap:20px;margin-top:14px;height:462px}
 .gsteps{display:flex;flex-direction:column;gap:8px}
 .gs{border:none;border-radius:16px;background:#fff;padding:7px 14px;text-align:right;display:flex;align-items:center;gap:12px;flex:1;transition:all .2s}
 .gs .n{width:40px;height:40px;border-radius:50%;background:var(--pink);color:#fff;font-family:var(--head);font-weight:800;font-size:21px;display:grid;place-items:center;flex:0 0 auto;box-shadow:0 0 0 4px rgba(229,9,127,.18)}
@@ -768,7 +768,7 @@ body.demo-on #hud,body.demo-on #help{display:none}
 .gbody{flex:1;display:grid;grid-template-columns:150px 1fr 230px;min-height:0}
 .gside{background:#EFECF5;padding:12px 10px;display:flex;flex-direction:column;gap:6px;border-left:1px solid #E1DCEA}
 .gi{padding:7px 10px;border-radius:10px;font-weight:600;color:#3E3752;position:relative}
-.gi.gems{background:#fff;color:var(--navy);font-weight:800}
+.gi.cust{background:#fff;color:var(--navy);font-weight:800}
 .gnew{margin-right:10px;padding:6px 10px;border-radius:99px;background:#fff;border:1.5px dashed #C9BEDA;font-weight:700;color:var(--teal-d);font-size:14px;position:relative}
 .gsub{font-size:12.5px;color:#8A829E;margin-top:10px}
 .gl{height:9px;border-radius:9px;background:#DDD7E8;margin:3px 4px}.gl.s{width:60%}
@@ -797,6 +797,29 @@ body.demo-on #hud,body.demo-on #help{display:none}
 .gmock.focus .bd{opacity:.3}
 .gmock.focus [data-s].on{box-shadow:0 0 0 3px var(--pink),0 0 0 7px rgba(229,9,127,.25)}
 .gmock.focus [data-s].on>.bd{opacity:1;transform:scale(1.25)}
+/* v7: Gemini Skills mock */
+.gbody.sk{grid-template-columns:150px 1fr 236px}
+.gnew.skl{border-style:solid;background:var(--navy);color:#fff;border-color:var(--navy)}
+.gways{display:flex;gap:8px;position:relative}
+.gway{flex:1;border:1.5px solid #D6CFE3;border-radius:12px;padding:6px 6px;font-weight:800;font-size:12.5px;text-align:center;color:#3E3752;background:#FBFAFD;white-space:nowrap}
+.gway.onw{border-color:var(--pink);background:#FFF0F7;color:var(--navy)}
+.gways .bd{top:-12px;left:-10px}
+.gdesc{border:1.5px solid #D6CFE3;border-radius:10px;padding:5px 10px;font-size:13.5px;color:#3E3752}
+.gform{gap:7px}
+.gta{height:92px}
+.gsm{margin-right:auto;padding:4px 14px;font-size:13px}
+.gchat{position:relative;background:#fff;border:1px solid #E4E0EC;border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:5px}
+.gmenu{border:1px solid #E4E0EC;border-radius:10px;padding:4px;background:#FBFAFD}
+.gmh{font-size:11.5px;color:#8A829E;padding:1px 6px}
+.gmi{font-size:12.5px;padding:3px 6px;border-radius:7px;color:#3E3752}
+.gmi.on{background:#EEE8FD;color:#5A2FBF;font-weight:800}
+.ginput{display:flex;align-items:center;gap:6px;border:1.5px solid #D6CFE3;border-radius:99px;padding:4px 8px;font-size:13px}
+.gplus{width:20px;height:20px;border-radius:50%;background:#F1EEF6;display:grid;place-items:center;font-weight:800;color:var(--navy)}
+.gtyped b{color:var(--pink);font-size:15px}
+.gsk{display:inline-block;background:rgba(255,255,255,.18);border-radius:6px;padding:0 6px;font-size:11.5px;font-weight:700;margin-bottom:2px}
+.gchat .bd.b6{top:-10px;left:0}
+.gsm .bd.b5{top:-24px;left:-30px}
+.gauto{margin-top:auto;text-align:center;font-size:12px;line-height:1.4;color:#5B4F78;background:#F3EEFB;border-radius:10px;padding:6px 8px}
 /* projected practice */
 .pjhead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
 .pjhead h2{font-size:38px;margin-top:8px}
@@ -905,11 +928,11 @@ body.demo-on #hud,body.demo-on #help{display:none}
     <h1 class="rv" style="--d:2">מרעיון לתוצר<span class="l2">– חלק ב׳</span></h1>
     <svg class="squiggle rv" style="--d:3" viewBox="0 0 180 26"><path d="M4 14c18-16 30 12 48 0s30-16 48 0 30 12 48 0 18-8 28-4" fill="none" stroke="#E5097F" stroke-width="5" stroke-linecap="round"/></svg>
     <div class="sub rv" style="--d:4">עוזר אישי ב-Gemini לכל משימה שחוזרת</div>
-    <div class="chips rv" style="--d:5"><span class="chip t">סדנה מעשית · 3 שעות</span><span class="chip">חדש: Gems</span></div>
+    <div class="chips rv" style="--d:5"><span class="chip t">סדנה מעשית · 3 שעות</span><span class="chip">חדש: Skills ב-Gemini</span></div>
     <div class="owner rv" style="--d:6">אגף הדרכה ופיתוח למידה ארגונית</div>
   </div>
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div>
-  <aside class="notes">פתיחה חמה. המסר של היום: עוזר אישי ב-Gemini לכל משימה שחוזרת. ממשיכות מהתוצר של החלק הראשון, בונות יחד Gem ב-Gemini – עוזר אישי למשימה שחוזרת – ויוצאות עם תוצר שנמצא בשימוש. בדרך נכיר 4 טריקים קצרים, ואת הדבר החדש של היום – סקילים: מתכון קבוע שכותבות פעם אחת, והכלי משתמש בו בכל פעם שהמשימה חוזרת. חשוב לומר כבר עכשיו: כל אחת נמצאת בנקודה אחרת, וזה בסדר גמור. מי שלא התחילה – מתחילה היום, בליווי. ההשתתפות בכל חלק לפי בחירה.</aside>
+  <aside class="notes">פתיחה חמה. המסר של היום: עוזר אישי ב-Gemini לכל משימה שחוזרת. ממשיכות מהתוצר של החלק הראשון, בונות יחד סקיל ב-Gemini – עוזר אישי למשימה שחוזרת – ויוצאות עם תוצר שנמצא בשימוש. בדרך נכיר 4 טריקים קצרים, ואת הדבר החדש של היום – סקילים: מתכון קבוע שכותבות פעם אחת, והכלי משתמש בו בכל פעם שהמשימה חוזרת. חשוב לומר כבר עכשיו: כל אחת נמצאת בנקודה אחרת, וזה בסדר גמור. מי שלא התחילה – מתחילה היום, בליווי. ההשתתפות בכל חלק לפי בחירה.</aside>
 </section>
 
 <!-- 2 AGENDA -->
@@ -922,7 +945,7 @@ body.demo-on #hud,body.demo-on #help{display:none}
     <div class="stn rv" style="--d:3"><div class="n">2</div><div class="ic"><svg class="ico"><use href="#i-bolt"/></svg></div>
       <h3>4 טריקים שמקצרים את הדרך</h3><p>קובץ, קול, עריכה, הנחיות</p><span class="dur">20 דק'</span></div>
     <div class="stn new rv" style="--d:4"><span class="newb">חדש היום</span><div class="n">3</div><div class="ic"><svg class="ico"><use href="#i-recipe"/></svg></div>
-      <h3>סקילים</h3><p>בונות יחד Gem ב-Gemini</p><span class="dur">30 דק'</span></div>
+      <h3>סקילים</h3><p>בונות יחד סקיל ב-Gemini</p><span class="dur">30 דק'</span></div>
     <div class="stn big rv" style="--d:5"><span class="brk">אחרי הפסקה קצרה</span><div class="n">4</div><div class="ic"><svg class="ico"><use href="#i-pen"/></svg></div>
       <h3>סדנת השלמה</h3><p>עבודה על התוצר – ב-3 קבוצות</p><span class="dur">60 דק'</span></div>
     <div class="stn rv" style="--d:6"><div class="n">5</div><div class="ic"><svg class="ico"><use href="#i-shield"/></svg></div>
@@ -1081,13 +1104,13 @@ body.demo-on #hud,body.demo-on #help{display:none}
     <span class="tag dark dur rv" style="--d:4">30 דק'</span>
   </div>
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">תחנה 3 – 30 דקות (11:05–11:35), הדבר החדש של היום. חלוקה מוצעת: מה זה סקיל – 4 דקות; אנטומיה של סקיל טוב – 4 דקות; דוגמאות מהעבודה והדגמה – 4 דקות; איך יוצרים Gem ב-Gemini – 3 דקות; תרגול משותף עם קובץ התרגול המוקרן – 15 דקות (שעון: 15). המסר: עד עכשיו כתבנו בקשה טובה בכל פעם מחדש. סקיל הוא הבקשה הטובה – שמורה, עם דוגמה וגבולות – למשימה שחוזרת שוב ושוב. אחרי התחנה – הפסקה קצרה, ואז סדנת ההשלמה, שבה אפשר להשתמש בסקיל או לבנות אחד לתוצר שלכן. לומר: כותבות פעם אחת הוראות למשימה שחוזרת – והכלי עושה אותה באותה איכות בכל פעם. היום בונות יחד סקיל אחד כ-Gem ב-Gemini, וכל אחת מפעילה אותו. סדר השקפים בתחנה: מה זה סקיל ← אנטומיה ← דוגמאות מהעבודה ← איך יוצרים Gem ← תרגול משותף (השלבים) ← חומר התרגול על המסך.</aside>
+  <aside class="notes">תחנה 3 – 30 דקות (11:05–11:35), הדבר החדש של היום. חלוקה מוצעת: מה זה סקיל – 4 דקות; אנטומיה של סקיל טוב – 4 דקות; דוגמאות מהעבודה והדגמה – 4 דקות; איך בונים סקיל ב-Gemini – 3 דקות; תרגול משותף עם קובץ התרגול המוקרן – 15 דקות (שעון: 15). המסר: עד עכשיו כתבנו בקשה טובה בכל פעם מחדש. סקיל הוא הבקשה הטובה – שמורה, עם דוגמה וגבולות – למשימה שחוזרת שוב ושוב. אחרי התחנה – הפסקה קצרה, ואז סדנת ההשלמה, שבה אפשר להשתמש בסקיל או לבנות אחד לתוצר שלכן. לומר: כותבות פעם אחת הוראות למשימה שחוזרת – והכלי עושה אותה באותה איכות בכל פעם. היום בונות יחד סקיל אחד ב-Gemini, שומרות אותו שם וכל אחת מפעילה אותו. סדר השקפים בתחנה: מה זה סקיל ← אנטומיה ← דוגמאות מהעבודה ← איך בונים סקיל ← תרגול משותף (השלבים) ← חומר התרגול על המסך.</aside>
 </section>
 
 <!-- S2 WHAT IS A SKILL (NEW v4) -->
 <section class="slide" data-title="מה זה סקיל? בקשה חד-פעמית מול מתכון קבוע">
   <span class="tag rv" style="--d:0">תחנה 3 · מה זה סקיל</span>
-  <h2 class="rv" style="--d:1">סקיל = <span class="acc">מתכון קבוע</span><span class="gpill">ב-Gemini זה Gem</span></h2>
+  <h2 class="rv" style="--d:1">סקיל = <span class="acc">מתכון קבוע</span><span class="gpill">ב-Gemini: Skills</span></h2>
   
   <div class="skvs">
     <div class="skc card one rv" style="--d:3"><div class="hd"><span class="b" style="background:var(--lav);color:var(--navy)"><svg class="ico"><use href="#i-chat"/></svg></span><span>בקשה חד-פעמית<small>מה שעשינו עד עכשיו</small></span></div>
@@ -1101,9 +1124,9 @@ body.demo-on #hud,body.demo-on #help{display:none}
           <li><svg class="ico"><use href="#i-check"/></svg>דוגמה טובה וקובץ עזר</li>
           <li><svg class="ico"><use href="#i-check"/></svg>משתפות עם הצוות</li></ul></div>
   </div>
-  <div class="sknames rv" style="--d:7"><span>גם בכלים אחרים:</span><span class="nm">GPTs</span><span class="nm">Projects</span><span class="nm">Skills</span></div>
+  <div class="sknames rv" style="--d:7"><span>גם בכלים אחרים:</span><span class="nm">GPTs</span><span class="nm">Projects</span></div>
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">5 דקות. האנלוגיה: מתכון קבוע במטבח – כותבות אותו פעם אחת, עם המרכיבים, השלבים ואיך זה צריך להיראות בסוף, ומאז כל אחת יכולה להכין את המנה באותה איכות. בקשה חד-פעמית טובה למשימה שקורית פעם אחת; סקיל שווה כשהמשימה חוזרת – כל שבוע, כל פנייה, כל ישיבה. להזכיר את ההבדל מטריק 4: ההנחיות הקבועות הן סגנון כללי; סקיל הוא הוראות למשימה אחת. בסדנה הזו עובדות ב-Gemini, ושם סקיל נקרא Gem – עוזר אישי עם הוראות קבועות (ואם רוצים גם קבצי ידע). אותו רעיון קיים בכלים אחרים בשמות GPTs, Projects או Skills – מזכירות בקצרה ולא מתעכבות. איך יוצרים Gem בפועל – בשקף 14. מי שאין לה גישה ל-Gems – שומרת את הסקיל בקובץ ומדביקה בתחילת שיחה; זה עובד כמעט אותו דבר. חוקי הברזל בתוקף: בלי שמות, ת.ז., מידע רפואי או סוציאלי. הגדרה לומר בעל-פה: סקיל הוא סט הוראות שמור (ואם רוצות – גם קובץ עזר ודוגמה), שהכלי טוען כדי לעשות משימה חוזרת באותה דרך טובה, בכל פעם. ההבדל מטריק 4: הנחיה קבועה = איך אני כותבת תמיד; סקיל = איך עושים משימה מסוימת, צעד אחר צעד. ב-Gemini זה נקרא Gem – ואותו נבנה היום.</aside>
+  <aside class="notes">5 דקות. האנלוגיה: מתכון קבוע במטבח – כותבות אותו פעם אחת, עם המרכיבים, השלבים ואיך זה צריך להיראות בסוף, ומאז כל אחת יכולה להכין את המנה באותה איכות. בקשה חד-פעמית טובה למשימה שקורית פעם אחת; סקיל שווה כשהמשימה חוזרת – כל שבוע, כל פנייה, כל ישיבה. להזכיר את ההבדל מטריק 4: ההנחיות הקבועות הן סגנון כללי; סקיל הוא הוראות למשימה אחת. בסדנה הזו עובדות ב-Gemini, ושם שומרות סקיל כ-Skill (סקיל) – הוראות קבועות למשימה (ואם רוצות גם קבצי עזר). אותו רעיון קיים בכלים אחרים בשמות GPTs או Projects – מזכירות בקצרה ולא מתעכבות. איך בונים סקיל בפועל – בשקף 14. מי שאין לה גישה לסקילים – שומרת את הסקיל בקובץ ומדביקה בתחילת שיחה; זה עובד כמעט אותו דבר. חוקי הברזל בתוקף: בלי שמות, ת.ז., מידע רפואי או סוציאלי. הגדרה לומר בעל-פה: סקיל הוא סט הוראות שמור (ואם רוצות – גם קובץ עזר ודוגמה), שהכלי טוען כדי לעשות משימה חוזרת באותה דרך טובה, בכל פעם. ההבדל מטריק 4: הנחיה קבועה = איך אני כותבת תמיד; סקיל = איך עושים משימה מסוימת, צעד אחר צעד. ב-Gemini שומרות אותו כ-Skill – ואותו נבנה היום.</aside>
 </section>
 
 <!-- S3 ANATOMY (NEW v4) -->
@@ -1143,49 +1166,57 @@ body.demo-on #hud,body.demo-on #help{display:none}
   </div>
   
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">5 דקות. שלוש משימות שחוזרות אצלנו כל הזמן: סיכום ישיבה בפורמט קבוע, מענה לפניית אזרח בשפה ברורה ואמפתית, והפיכת נוהל ארוך לדף עזר. לוחצות על כל דוגמה כדי להציג את הסקיל; כפתור ההעתקה מעתיק אותו כדי להדביק בכלי. כפתור "הדגמה" מריץ הדגמה קצרה (כ-35 שניות): שומרות סקיל פעם אחת, פותחות שיחה חדשה, מדביקות רשימות – ומקבלות סיכום במבנה הקבוע. במענה לפניות: התבנית כללית, בלי פרטי הפונה – את השם והפרטים ממלאות לבד, בקובץ. לשאול את החדר: "איזו משימה אצלכן חוזרת כל שבוע?" – זה הסקיל הבא שלכן. איפה שומרות? ב-Gemini – כ-Gem (בשקף הבא: איך יוצרים). אין גישה? שומרות את הסקיל בקובץ ומדביקות בתחילת השיחה.</aside>
+  <aside class="notes">5 דקות. שלוש משימות שחוזרות אצלנו כל הזמן: סיכום ישיבה בפורמט קבוע, מענה לפניית אזרח בשפה ברורה ואמפתית, והפיכת נוהל ארוך לדף עזר. לוחצות על כל דוגמה כדי להציג את הסקיל; כפתור ההעתקה מעתיק אותו כדי להדביק בכלי. כפתור "הדגמה" מריץ הדגמה קצרה (כ-35 שניות): שומרות סקיל פעם אחת, פותחות שיחה חדשה, מדביקות רשימות – ומקבלות סיכום במבנה הקבוע. במענה לפניות: התבנית כללית, בלי פרטי הפונה – את השם והפרטים ממלאות לבד, בקובץ. לשאול את החדר: "איזו משימה אצלכן חוזרת כל שבוע?" – זה הסקיל הבא שלכן. איפה שומרות? ב-Gemini – כ-Skill, כלומר סקיל (בשקף הבא: איך בונים). אין גישה? שומרות את הסקיל בקובץ ומדביקות בתחילת השיחה.</aside>
 </section>
 
-<!-- S5a GEMINI GEM HOW-TO (NEW v5) -->
-<section class="slide" data-title="איך יוצרים Gem ב-Gemini – שלב אחר שלב">
-  <span class="tag rv" style="--d:0">תחנה 3 · יוצרות Gem ב-Gemini</span>
-  <h2 class="rv" style="--d:1;font-size:40px">איך יוצרים <span class="acc">Gem</span> – שלב אחר שלב</h2>
-  <div class="gem">
+<!-- S5a GEMINI SKILLS HOW-TO (v7) -->
+<section class="slide" data-title="איך בונים סקיל ב-Gemini – שלב אחר שלב">
+  <span class="tag rv" style="--d:0">תחנה 3 · בונות סקיל ב-Gemini</span>
+  <h2 class="rv" style="--d:1;font-size:40px">איך בונים <span class="acc">סקיל</span> ב-Gemini – שלב אחר שלב</h2>
+  <div class="ghw">
     <div class="gsteps rv" style="--d:2" id="gSteps">
       <button class="gs" data-i="1"><span class="n">1</span><span><b>נכנסות ל-Gemini</b><span class="s"><span dir="ltr">gemini.google.com</span></span></span></button>
-      <button class="gs" data-i="2"><span class="n">2</span><span><b>Gems ואז Gem חדש</b><span class="s">בתפריט הצד</span></span></button>
-      <button class="gs" data-i="3"><span class="n">3</span><span><b>שם ברור</b><span class="s">למשל: "מסכם ישיבות צוות"</span></span></button>
-      <button class="gs" data-i="4"><span class="n">4</span><span><b>הוראות (Instructions)</b><span class="s">מדביקות את 6 החלקים</span></span></button>
-      <button class="gs" data-i="5"><span class="n">5</span><span><b>ידע (Knowledge)</b><span class="s">אם רוצות: קובץ דוגמה נקי</span></span></button>
-      <button class="gs" data-i="6"><span class="n">6</span><span><b>תצוגה מקדימה ← שמירה</b><span class="s">בודקות, מדייקות, שומרות</span></span></button>
+      <button class="gs" data-i="2"><span class="n">2</span><span><b>התאמה אישית ← סקילים</b><span class="s">בתפריט הצד · אם לא רואות – קודם "עוד"</span></span></button>
+      <button class="gs" data-i="3"><span class="n">3</span><span><b>יצירה: עם Gemini או ידנית</b><span class="s">מתארות – או ממלאות בעצמן</span></span></button>
+      <button class="gs" data-i="4"><span class="n">4</span><span><b>שם, תיאור והוראות</b><span class="s">בהוראות – מדביקות את 6 החלקים</span></span></button>
+      <button class="gs" data-i="5"><span class="n">5</span><span><b>קבצי עזר, אם רוצות ← יצירה</b><span class="s">קובץ דוגמה נקי · ולוחצות "יצירה"</span></span></button>
+      <button class="gs" data-i="6"><span class="n">6</span><span><b>מפעילות בשיחה</b><span class="s"><span dir="ltr">/</span> ואז שם הסקיל · או <span dir="ltr">+</span> · או לבד</span></span></button>
     </div>
     <div class="gmock rv" style="--d:3" id="gMock">
       <div class="gtop"><span class="gdots"><i></i><i></i><i></i></span><span class="gurl" data-s="1"><span dir="ltr">gemini.google.com</span><span class="bd">1</span></span></div>
-      <div class="gbody">
+      <div class="gbody sk">
         <div class="gside">
           <div class="gi">צ'אט חדש</div>
-          <div class="gi gems" data-s="2">Gems<span class="bd">2</span></div>
-          <div class="gnew" data-s="2">+ Gem חדש</div>
+          <div class="gi cust" data-s="2">התאמה אישית<span class="bd">2</span></div>
+          <div class="gnew skl" data-s="2">סקילים</div>
+          <div class="gi">עוד</div>
           <div class="gsub">שיחות אחרונות</div><div class="gl"></div><div class="gl"></div><div class="gl s"></div>
         </div>
         <div class="gform">
-          <div class="gfh"><b>Gem חדש</b><span class="gsave" data-s="6">שמירה<span class="bd">6</span></span></div>
-          <div class="gf" data-s="3"><label>שם</label><div class="gin">מסכם ישיבות צוות</div><span class="bd">3</span></div>
-          <div class="gf" data-s="4"><label>הוראות</label><div class="gta">מתי: כשמדביקות רשימות גולמיות מישיבת צוות.<br>הוראות: שלפי החלטות, משימות (מה · מי · עד מתי) ונושאים פתוחים…<br>פורמט: כותרת · החלטות · טבלת משימות…<br>לא לעשות: לא להמציא · בלי פרטים על פונים<span class="gspk">✦</span></div><span class="bd">4</span></div>
-          <div class="gf" data-s="5"><label>ידע <small>(אם רוצות)</small></label><div class="gkn"><span class="gadd">+ הוספת קבצים</span><span class="gfile">סיכום-לדוגמה.docx</span></div><span class="bd">5</span></div>
+          <div class="gfh"><b>סקילים</b><span class="gsave" data-s="3">יצירה</span></div>
+          <div class="gways" data-s="3"><span class="gway">יצירה בשיחה עם Gemini</span><span class="gway onw">יצירה ידנית</span><span class="bd">3</span></div>
+          <div class="gf" data-s="4"><label>שם</label><div class="gin">מסכם ישיבות צוות</div><span class="bd">4</span></div>
+          <div class="gf gd2" data-s="4"><label>תיאור</label><div class="gdesc">סיכום ישיבת צוות בפורמט קבוע</div></div>
+          <div class="gf" data-s="4"><label>הוראות</label><div class="gta">מתי: כשמדביקות רשימות גולמיות מישיבת צוות.<br>הוראות: שלפי החלטות, משימות (מה · מי · עד מתי) ונושאים פתוחים…<br>פורמט: כותרת · החלטות · טבלת משימות…<br>לא לעשות: לא להמציא · בלי פרטים על פונים</div></div>
+          <div class="gf gk5" data-s="5"><label>קבצי עזר <small>(אם רוצות)</small></label><div class="gkn"><span class="gadd">+ הוספת קבצים</span><span class="gfile">סיכום-לדוגמה.docx</span><span class="gsave gsm" data-s="5">יצירה<span class="bd b5">5</span></span></div></div>
         </div>
         <div class="gprev" data-s="6">
-          <div class="gph">תצוגה מקדימה<span class="bd">6</span></div>
-          <div class="gmsg u">רשימות: משמרת נוספת ג' 12–14 סגור. טופס דיגיטלי מ-17.1…</div>
+          <div class="gph">שיחה חדשה</div>
+          <div class="gchat">
+            <span class="bd b6">6</span>
+            <div class="ginput"><span class="gplus">+</span><span class="gtyped"><b dir="ltr">/</b> מסכם…</span></div>
+            <div class="gmenu"><div class="gmi on"><b dir="ltr">/</b> מסכם ישיבות צוות</div><div class="gmi">מענה לפנייה</div></div>
+          </div>
+          <div class="gmsg u"><span class="gsk">מסכם ישיבות צוות</span><br>רשימות: משמרת נוספת ג' 12–14…</div>
           <div class="gmsg a"><b>סיכום ישיבת צוות</b><br>החלטות: משמרת נוספת בימי ג'…<br>משימות: הדרכה על הטופס – <span class="ph">[לא נקבע]</span></div>
-          <div class="gpin">כתבו כאן…</div>
+          <div class="gauto">✦ Gemini יכול גם לזהות לבד · ואפשר לשלב כמה סקילים</div>
         </div>
       </div>
     </div>
   </div>
   
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">כ-3 דקות, ממש לפני התרגול המשותף – ואז חוזרות לשקף הזה בשלב "כל אחת יוצרת Gem". לוחצות על כל צעד, והמספר המתאים מודגש בשרטוט. הצעדים: 1. נכנסות ל-gemini.google.com עם חשבון הגוגל. 2. בתפריט הצד – Gems (מנהל ה-Gems) ואז "+ Gem חדש". 3. שם ברור, למשל "מסכם ישיבות צוות". 4. בתיבת ההוראות מדביקות את 6 החלקים של הסקיל; אפשר ללחוץ על אייקון הכוכב/העריכה כדי שהכלי ישפר את הניסוח – ואז לקרוא ולוודא שלא נוסף משהו שלא רצינו. 5. אם רוצות – תחת "ידע" מעלות קובץ דוגמה או נוהל קבוע, נקי מפרטים מזהים. 6. בחלונית התצוגה המקדימה בודקות מיד עם הרשימות המבולגנות, מדייקות את ההוראות אם צריך, ולוחצות "שמירה". לפני הסדנה: לוודא שהמשתתפות נכנסו לחשבון הגוגל ושאפשרות ה-Gems זמינה בחשבון; הממשק מתעדכן מדי פעם, ולכן כדאי לעבור על הצעדים בעצמכן יום-יומיים לפני. מי שאין לה גישה – שומרת את הסקיל בקובץ ומדביקה בתחילת שיחה. חוקי הברזל בתוקף גם כאן: בלי שמות, ת.ז., מידע רפואי או סוציאלי. אם שואלות: המסך ב-Gemini מתעדכן מדי פעם – שמות וכפתורים עשויים להיראות מעט אחרת. לא רואות Gems? בודקות שנכנסו לחשבון הנכון – או מדביקות את הסקיל בתחילת שיחה. ✦ בתיבת ההוראות = שיפור ניסוח אוטומטי.</aside>
+  <aside class="notes">כ-3 דקות, ממש לפני התרגול המשותף – ואז חוזרות לשקף הזה בשלב "כל אחת יוצרת סקיל". לוחצות על כל צעד, והמספר המתאים מודגש בשרטוט. הצעדים: 1. נכנסות ל-gemini.google.com עם חשבון הגוגל. 2. בתפריט הצד – "התאמה אישית" (Customize), ואחר כך למעלה "סקילים" (Skills). אם "התאמה אישית" לא מופיעה – לוחצות קודם על "עוד" (More). 3. לוחצות "יצירה" (Create) ובוחרות איך ליצור: "יצירה בשיחה עם Gemini" – מתארות מה רוצות, ו-Gemini בונה את הסקיל יחד איתכן; או "יצירה ידנית". (אפשר גם מתבנית מומלצת או בהעלאת קובץ SKILL.md – לא מתעכבות על זה.) 4. ביצירה ידנית ממלאות שם ברור (למשל "מסכם ישיבות צוות"), תיאור קצר של מה הסקיל עושה, ובהוראות מדביקות את 6 החלקים של הסקיל. 5. אם רוצות – מוסיפות קבצי עזר: קובץ דוגמה או נוהל קבוע, נקי מפרטים מזהים. בסוף לוחצות "יצירה" למעלה. 6. מפעילות את הסקיל בכל שיחה: מקלידות / (סלאש) ובוחרות את הסקיל, או לוחצות על +. גוגל מציינת שהקיצור / יתחלף בקרוב ב-@. Gemini יכול גם לזהות לבד מתי סקיל שמור מתאים לבקשה ולהפעיל אותו, ואפשר להשתמש בכמה סקילים יחד באותה שיחה. השרטוט הוא המחשה סכמטית – המסך האמיתי עשוי להיראות מעט אחרת. לפני הסדנה: לוודא שהמשתתפות נכנסו לחשבון הגוגל ושסקילים זמינים בחשבון; הממשק מתעדכן מדי פעם, ולכן כדאי לעבור על הצעדים בעצמכן יום-יומיים לפני. מי שאין לה גישה – שומרת את הסקיל בקובץ ומדביקה בתחילת שיחה. חוקי הברזל בתוקף גם כאן: בלי שמות, ת.ז., מידע רפואי או סוציאלי. אם שואלות: לא רואות "התאמה אישית"? לוחצות "עוד" בתפריט הצד, ובודקות שנכנסו לחשבון הנכון – או מדביקות את הסקיל בתחילת שיחה.</aside>
 </section>
 
 <!-- S5 SHARED PRACTICE (NEW v4) -->
@@ -1209,7 +1240,7 @@ body.demo-on #hud,body.demo-on #help{display:none}
     
   </div>
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">15 דקות (שעון: 15). את קובץ התרגול מחלקות מראש (מייל, תיקייה משותפת או הדפסה) – ואת אותו חומר מקרינים בשקף הבא (16) – ממשיכות אליו מיד אחרי הצגת השלבים. מדריך למנחה עם הסקיל המלא, צעדי ה-Gem והתוצר הצפוי: practice/מדריך למנחה - תרגול סקילים.docx. שלב 1 (2 דק'): קוראות יחד את רשימות הישיבה – שקף 16, לשונית "רשימות הישיבה". מה מבולגן? מה חסר? (שימו לב לשורה על המשפחה שהוסרה – בדיוק מה שלא מכניסים לכלי.) שלב 2 (7 דק'): בונות יחד את הסקיל – שקף 16, לשונית "תבנית הסקיל"; החדר מציע ניסוח לכל אחד מששת החלקים, ורק אחר כך חושפות את ההצעה. שלב 3 (5 דק'): כל אחת יוצרת Gem ב-Gemini לפי שקף 14 (אפשר לחזור אליו), מדביקה את ההוראות, ובודקת בתצוגה המקדימה על הרשימות: הומצא משהו? הופיע [לא נקבע] במקומות הנכונים? ואז שמירה. שלב 4 (דקה, אם רוצה): משנות שורה אחת כדי שה-Gem יתאים לישיבות אצלן, או רושמות בחלק ג' משימה חוזרת ל-Gem הבא. בשיחת הסיכום – "הדגשת מוקשים" בשקף 16. הסימונים נשמרים רק בדפדפן הזה. אין גישה ל-Gems? שומרות את הסקיל בקובץ ומדביקות בתחילת כל שיחה. לשלב 3 אפשר לחזור לשקף 14 (חץ ימינה פעמיים).</aside>
+  <aside class="notes">15 דקות (שעון: 15). את קובץ התרגול מחלקות מראש (מייל, תיקייה משותפת או הדפסה) – ואת אותו חומר מקרינים בשקף הבא (16) – ממשיכות אליו מיד אחרי הצגת השלבים. מדריך למנחה עם הסקיל המלא, צעדי יצירת הסקיל ב-Gemini והתוצר הצפוי: practice/מדריך למנחה - תרגול סקילים.docx. שלב 1 (2 דק'): קוראות יחד את רשימות הישיבה – שקף 16, לשונית "רשימות הישיבה". מה מבולגן? מה חסר? (שימו לב לשורה על המשפחה שהוסרה – בדיוק מה שלא מכניסים לכלי.) שלב 2 (7 דק'): בונות יחד את הסקיל – שקף 16, לשונית "תבנית הסקיל"; החדר מציע ניסוח לכל אחד מששת החלקים, ורק אחר כך חושפות את ההצעה. שלב 3 (5 דק'): כל אחת יוצרת סקיל ב-Gemini לפי שקף 14 (אפשר לחזור אליו), מדביקה את ההוראות ולוחצת "יצירה". אחר כך פותחת שיחה חדשה, מקלידה / ובוחרת את הסקיל (או לוחצת +), מדביקה את הרשימות ובודקת: הומצא משהו? הופיע [לא נקבע] במקומות הנכונים? שלב 4 (דקה, אם רוצה): משנות שורה אחת בסקיל כדי שיתאים לישיבות אצלן, או רושמות בחלק ג' משימה חוזרת לסקיל הבא. בשיחת הסיכום – "הדגשת מוקשים" בשקף 16. הסימונים נשמרים רק בדפדפן הזה. אין גישה לסקילים? שומרות את הסקיל בקובץ ומדביקות בתחילת כל שיחה. לשלב 3 אפשר לחזור לשקף 14 (חץ ימינה פעמיים).</aside>
 </section>
 
 <!-- S5c PROJECTED PRACTICE FILE (NEW v5) -->
@@ -1253,7 +1284,7 @@ body.demo-on #hud,body.demo-on #help{display:none}
     </div>
   </div>
   <div class="foot"><b>מחוברים</b> – אנשים, ידע, דיגיטל</div><div class="num"></div>
-  <aside class="notes">שקף ההקרנה של קובץ התרגול – אותו טקסט בדיוק כמו בחלק א' של "קובץ תרגול - סקיל משותף". לשונית "רשימות הישיבה": קוראות יחד בקול (שלב 1). "הדגשת מוקשים" מסמנת מה חסר (אחראית או מועד), את נקודת הפרטיות (השיחה על המשפחה – לא נכנסת לכלי) ואת ההחלטות והנושאים הפתוחים – טוב לשיחת הסיכום, אחרי שכל אחת בדקה את התוצאה שלה. לשונית "תבנית הסקיל": ממלאות יחד את 6 החלקים (שלב 2); "הצגת הצעה" חושפת ניסוח מוצע לכל חלק – עדיף לחשוף רק אחרי שהחדר הציע ניסוח משלו. "העתקת הטקסט" מעתיקה את מה שמוצג – כדי להדביק ב-Gemini (בתצוגה המקדימה של ה-Gem) או לשלוח למשתתפות.</aside>
+  <aside class="notes">שקף ההקרנה של קובץ התרגול – אותו טקסט בדיוק כמו בחלק א' של "קובץ תרגול - סקיל משותף". לשונית "רשימות הישיבה": קוראות יחד בקול (שלב 1). "הדגשת מוקשים" מסמנת מה חסר (אחראית או מועד), את נקודת הפרטיות (השיחה על המשפחה – לא נכנסת לכלי) ואת ההחלטות והנושאים הפתוחים – טוב לשיחת הסיכום, אחרי שכל אחת בדקה את התוצאה שלה. לשונית "תבנית הסקיל": ממלאות יחד את 6 החלקים (שלב 2); "הצגת הצעה" חושפת ניסוח מוצע לכל חלק – עדיף לחשוף רק אחרי שהחדר הציע ניסוח משלו. "העתקת הטקסט" מעתיקה את מה שמוצג – כדי להדביק ב-Gemini (בהוראות של הסקיל, או בשיחה שמפעילה אותו) או לשלוח למשתתפות.</aside>
 </section>
 
 <!-- 9 DIVIDER 3 -->
@@ -1957,7 +1988,7 @@ window.DemoClips={Player:Player,CLIPS:CLIPS};
   /* v4 skills: shared practice tracker */
   var SP=[['קוראות יחד','','מה מבולגן? מה חסר?'],
           ['בונות יחד','','ממלאות את 6 החלקים'],
-          ['כל אחת יוצרת Gem','','הוראות ← תצוגה מקדימה ← שמירה'],
+          ['כל אחת יוצרת סקיל','','הוראות ← יצירה ← הפעלה בשיחה'],
           ['מתאימות לעצמי','אם רוצה','שורה אחת – לישיבות שלי']];
   var skDone=store.get('skill',[false,false,false,false]),skCk=$('skChecks');
   SP.forEach(function(p,i){var c=document.createElement('button');c.className='tkc';
@@ -1969,7 +2000,7 @@ window.DemoClips={Player:Player,CLIPS:CLIPS};
   $('skReset').onclick=function(){skDone=[false,false,false,false];drawSP();};
   drawSP();
 
-  /* v5: Gemini Gem how-to */
+  /* v5: Gemini skill how-to */
   var gS=[].slice.call(document.querySelectorAll('#gSteps .gs')),gM=$('gMock');
   function showG(i){gS.forEach(function(b){b.classList.toggle('sel',Number(b.dataset.i)===i)});gM.classList.toggle('focus',i>0);
     [].forEach.call(gM.querySelectorAll('[data-s]'),function(e){e.classList.toggle('on',Number(e.dataset.s)===i)});}
